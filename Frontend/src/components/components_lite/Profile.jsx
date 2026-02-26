@@ -94,11 +94,11 @@ const Profile = () => {
       <div className="max-w-4xl mx-auto bg-white rounded-2xl">
         <h1 className="text-lg my-5 font-bold">Applied Jobs</h1>
 
-        {/* Add Application Table */}
+       
         <AppliedJob />
       </div>
 
-      {/* Edit Profile Modal */}
+     
       <EditProfileModal open={open} setOpen={setOpen} />
     </div>
   );

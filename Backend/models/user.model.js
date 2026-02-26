@@ -41,17 +41,17 @@ const userSchema = new mongoose.Schema(
       },
       skills: [{ type: String }],
       resume: {
-        type: String, // URL to resume file
+        type: String, 
       },
       resumeOriginalname: {
-        type: String, // Original name of resume file
+        type: String, 
       },
       company: {
         type: mongoose.Schema.Types.ObjectId,
         ref: "Company",
       },
       profilePhoto: {
-        type: String, // URL to profile photo file
+        type: String,
         default: "",
       },
     },

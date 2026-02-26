@@ -62,7 +62,7 @@ const appRouter = createBrowserRouter([
     element: <Creator/>
   },
 
-  // /admin
+  
   {
     path: "/admin/companies",
     element: (

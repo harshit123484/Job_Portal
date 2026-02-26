@@ -10,14 +10,13 @@ const Jobs = () => {
   const [filterJobs, setFilterJobs] = useState(allJobs);
 
   useEffect(() => {
-    // If no search query is provided, reset to all jobs
-    //     if (searchedQuery)
+   
     if (!searchedQuery || searchedQuery.trim() === "") {
       setFilterJobs(allJobs);
       return;
     }
 
-    // Filter based on the searched query across various fields (title, description, etc.)
+    
     const filteredJobs = allJobs.filter((job) => {
       const query = searchedQuery.toLowerCase();
       return (

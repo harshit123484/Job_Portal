@@ -20,7 +20,7 @@ const EditProfileModal = ({ open, setOpen }) => {
   const { user } = useSelector((store) => store.auth);
 
   const [input, setInput] = useState({
-    fullname: user?.fullname, // Corrected from fullnamename to fullname
+    fullname: user?.fullname, 
     email: user?.email,
     phoneNumber: user?.phoneNumber,
     bio: user?.profile?.bio,
@@ -59,7 +59,7 @@ const EditProfileModal = ({ open, setOpen }) => {
         }
       );
       if (res.data.success) {
-        // dispatch(setUser(res.data.user));
+       
         dispatch(setUser({ ...res.data.user, skills: input.skills }));
         toast.success(res.data.message);
       }
@@ -89,7 +89,7 @@ const EditProfileModal = ({ open, setOpen }) => {
           <DialogHeader>
             <DialogTitle>Edit Profile</DialogTitle>
           </DialogHeader>
-          {/* Form for editing profile */}
+         
           <form onSubmit={handleFileChange}>
             <div className="grid gap-4 py-4">
               <div className="grid grid-cols-4 items-center gap-4">
@@ -125,8 +125,8 @@ const EditProfileModal = ({ open, setOpen }) => {
                 <input
                   type="tel"
                   id="phone"
-                  value={input.phoneNumber} // Ensure this is correctly set
-                  name="phoneNumber" // Ensure this matches the expected key
+                  value={input.phoneNumber} 
+                  name="phoneNumber" 
                   onChange={changeEventHandler}
                   className="col-span-3 border border-gray-300 rounded-md p-2"
                 />
@@ -144,7 +144,7 @@ const EditProfileModal = ({ open, setOpen }) => {
                   className="col-span-3 border border-gray-300 rounded-md p-2"
                 />
               </div>
-              {/* skills */}
+             
               <div className="grid grid-cols-4 items-center gap-4">
                 <Label htmlFor="skills" className="text-right">
                   Skills
@@ -157,7 +157,7 @@ const EditProfileModal = ({ open, setOpen }) => {
                   className="col-span-3 border border-gray-300 rounded-md p-2"
                 />
               </div>
-              {/* Resume file upload */}
+             
               <div className="grid grid-cols-4 items-center gap-4">
                 <Label htmlFor="file" className="text-right">
                   Resume

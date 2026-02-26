@@ -67,7 +67,7 @@ const ApplicantsTable = () => {
                       rel="noopener noreferrer"
                     >
                       Download
-                      {/* {item?.applicant?.profile?.resume} */}
+                     
                     </a>
                   ) : (
                     <span>NA</span>

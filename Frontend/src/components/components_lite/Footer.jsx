@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 const Footer = () => {
   return (
     <div>
-      {/* Footer for the current page */}
+     
       <div
         style={{
           textAlign: "center",
@@ -12,9 +12,9 @@ const Footer = () => {
           backgroundColor: "#f1f1f1",
         }}
       >
-        <p>© 2024 Sunfire Sensei. All rights reserved.</p>
+        <p>© 2026 Saini ji. All rights reserved.</p>
         <p>
-          Powered by <a href="https://github.com/ankitpathak62">Ankit Pathak</a>
+          Powered by <a href="https://github.com/harshit123484">Harshit Saini Github</a>
         </p>
         <p>
           <Link to={"/PrivacyPolicy"}>Privacy Policy </Link> |

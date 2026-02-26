@@ -173,7 +173,7 @@ export const updateProfile = async (req, res) => {
     const { fullname, email, phoneNumber, bio, skills } = req.body;
     const file = req.file;
 
-    const userId = req.id; // Assuming authentication middleware sets req.id
+    const userId = req.id; 
     const user = await User.findById(userId);
 
     if (!user) {

@@ -35,7 +35,7 @@ export const registerCompany = async (req, res) => {
 
 export const getAllCompanies = async (req, res) => {
   try {
-    const userId = req.id; // loggedin user id
+    const userId = req.id; 
     const companies = await Company.find({ userId });
     if (!companies) {
       return res.status(404).json({ message: "No companies found" });
@@ -49,7 +49,7 @@ export const getAllCompanies = async (req, res) => {
   }
 };
 
-//get company by id
+
 export const getCompanyById = async (req, res) => {
   try {
     const companyId = req.params.id;
@@ -63,12 +63,12 @@ export const getCompanyById = async (req, res) => {
   }
 };
 
-//update company details
+
 export const updateCompany = async (req, res) => {
   try {
     const { name, description, website, location } = req.body;
     const file = req.file;
-    //cloudinary
+
     const fileUri = getDataUri(file);
     const cloudResponse = await cloudinary.uploader.upload(fileUri.content);
     const logo = cloudResponse.secure_url;

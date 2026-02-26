@@ -10,7 +10,7 @@ export const applyJob = async (req, res) => {
         .status(400)
         .json({ message: "Invalid job id", success: false });
     }
-    // check if the user already has applied for this job
+   
     const existingApplication = await Application.findOne({
       job: jobId,
       applicant: userId,
@@ -21,12 +21,12 @@ export const applyJob = async (req, res) => {
         success: false,
       });
     }
-    //check if the job exists or not
+    
     const job = await Job.findById(jobId);
     if (!job) {
       return res.status(404).json({ message: "Job not found", success: false });
     }
-    // create a new application
+  
 
     const newApplication = await Application.create({
       job: jobId,
@@ -97,7 +97,7 @@ export const updateStatus = async (req, res) => {
       });
     }
 
-    // find the application by applicantion id
+   
     const application = await Application.findOne({ _id: applicationId });
     if (!application) {
       return res.status(404).json({
@@ -106,7 +106,7 @@ export const updateStatus = async (req, res) => {
       });
     }
 
-    // update the status
+    
     application.status = status.toLowerCase();
     await application.save();
 

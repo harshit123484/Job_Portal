@@ -6,7 +6,7 @@ import { Button } from "../ui/button";
 import { LogOut, User2 } from "lucide-react";
 import { useDispatch, useSelector } from "react-redux";
 import { toast } from "sonner";
-import axios from "axios"; // Import axios
+import axios from "axios"; 
 import { setUser } from "@/redux/authSlice";
 import { USER_API_ENDPOINT } from "@/utils/data";
 
@@ -42,6 +42,7 @@ const Navbar = () => {
             <span className="text-[#6B3AC2]"> Job </span>{" "}
             <span className="text-[#FA4F09]">Portal</span>
           </h1>
+
         </div>
         <div className="flex items-center gap-10">
           <ul className="flex font-medium items-center gap-6">

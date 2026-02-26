@@ -1,5 +1,5 @@
 import { Job } from "../models/job.model.js";
-//Admin job posting
+
 export const postJob = async (req, res) => {
   try {
     const {
@@ -54,7 +54,7 @@ export const postJob = async (req, res) => {
   }
 };
 
-//Users
+
 export const getAllJobs = async (req, res) => {
   try {
     const keyword = req.query.keyword || "";
@@ -80,7 +80,7 @@ export const getAllJobs = async (req, res) => {
   }
 };
 
-//Users
+
 export const getJobById = async (req, res) => {
   try {
     const jobId = req.params.id;
@@ -97,7 +97,7 @@ export const getJobById = async (req, res) => {
   }
 };
 
-//Admin job created
+
 
 export const getAdminJobs = async (req, res) => {
   try {

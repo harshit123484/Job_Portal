@@ -11,7 +11,7 @@ import applicationRoute from "./routes/application.route.js";
 dotenv.config({});
 const app = express();
 
-//middleware
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
@@ -26,7 +26,7 @@ app.use(cors(corsOptions));
 const PORT = process.env.PORT || 5001;
 
  
-//api's
+
 
 app.use("/api/user", userRoute);
 app.use("/api/company", companyRoute);

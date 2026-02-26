@@ -2,10 +2,10 @@ import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
   allJobs: [],
-  allAdminJobs: [], // This will hold
-  singleJob: null, // This will hold the job details when a user clicks on a job
+  allAdminJobs: [], 
+  singleJob: null, 
   searchJobByText: "",
-  allAppliedJobs: [], // This will hold
+  allAppliedJobs: [], 
   searchedQuery: "",
 };
 
@@ -14,13 +14,13 @@ const jobSlice = createSlice({
   initialState,
   reducers: {
     setAllJobs(state, action) {
-      state.allJobs = action.payload; // Update state with fetched jobs
+      state.allJobs = action.payload; 
     },
     setSingleJob(state, action) {
-      state.singleJob = action.payload; // Update state with fetched job details
+      state.singleJob = action.payload; 
     },
     setAllAdminJobs(state, action) {
-      state.allAdminJobs = action.payload; // Update state with fetched admin jobs
+      state.allAdminJobs = action.payload; 
     },
     setSearchJobByText(state, action) {
       state.searchJobByText = action.payload;

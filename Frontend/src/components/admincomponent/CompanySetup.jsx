@@ -57,9 +57,9 @@ const CompanySetup = () => {
           withCredentials: true,
         }
       );
-      console.log(res); // Debugging API response
+      console.log(res);
 
-      // Assuming a successful response has a `message` property
+     
       if (res.status === 200 && res.data.message) {
         toast.success(res.data.message);
         navigate("/admin/companies");
